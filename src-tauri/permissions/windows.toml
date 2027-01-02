@@ -1,0 +1,14 @@
+[[permission]]
+identifier = "allow-region"
+description = "Commands for region"
+commands.allow = ["get_region_selector_data", "complete_region_selection"]
+
+[[permission]]
+identifier = "allow-timer"
+description = "Commands for timer"
+commands.allow = ["get_countdown_data", "finish_countdown"]
+
+[[permission]]
+identifier = "allow-main"
+description = "Commands for main"
+commands.allow = ["get_app_version", "check_for_update", "install_update", "cancel_setup", "open_output_path", "get_environment_info", "install_environment", "setup_cuda", "set_python_path", "worker_get_status", "worker_list_monitors", "worker_activate_kindle", "worker_save_settings", "worker_preflight", "worker_start_run", "worker_stop_run", "open_region_selector", "open_countdown_overlay", "close_countdown_overlay"]

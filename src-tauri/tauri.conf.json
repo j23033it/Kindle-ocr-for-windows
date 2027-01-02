@@ -1,0 +1,59 @@
+{
+  "productName": "Kindle OCR",
+  "identifier": "com.kindleocr.app",
+  "version": "1.1.2",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist-ui"
+  },
+  "app": {
+    "security": {"csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost https://ipc.localhost ws://localhost:1420"},
+    "windows": [
+      {
+        "label": "main",
+        "title": "Kindle OCR",
+        "width": 980,
+        "height": 840,
+        "minWidth": 760,
+        "minHeight": 620
+      }
+    ]
+  },
+  "plugins": {
+    "updater": {
+      "requireSignedVersion": true,
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDdBMzI4QTlDNjI4QjQzMjAKUldRZ1E0dGluSW95ZWhRQ1JFblJFeko4YUt3dG5jOEFuVTlzeVIvN1pDbjMwK0VubzVNYVA5eEwK",
+      "endpoints": ["https://github.com/j23033it/Kindle-ocr-for-windows/releases/latest/download/latest.json"],
+      "windows": { "installMode": "passive" }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico",
+      "icons/icon.png"
+    ],
+    "resources": {
+      "../src/*.py": "python/src/",
+      "../requirements.txt": "python/requirements.txt",
+      "../requirements-windows-lock.txt": "python/requirements-windows-lock.txt"
+    },
+    "windows": {
+      "nsis": {
+        "languages": [
+          "Japanese",
+          "English"
+        ],
+        "installMode": "currentUser"
+      }
+    }
+  }
+}

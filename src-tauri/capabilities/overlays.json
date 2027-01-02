@@ -1,0 +1,20 @@
+[
+  {
+    "identifier": "region",
+    "windows": [
+      "region-selector"
+    ],
+    "permissions": [
+      "allow-region"
+    ]
+  },
+  {
+    "identifier": "timer",
+    "windows": [
+      "countdown-overlay"
+    ],
+    "permissions": [
+      "allow-timer"
+    ]
+  }
+]

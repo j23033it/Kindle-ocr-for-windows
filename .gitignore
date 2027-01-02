@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.ruff_cache/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+
+# Local secrets
+.env
+*.local.json
+
+node_modules/
+dist-ui/
+src-tauri/target/
+src-tauri/gen/

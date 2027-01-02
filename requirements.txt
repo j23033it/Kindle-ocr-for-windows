@@ -1,0 +1,11 @@
+ocrmypdf>=16.0
+pyautogui>=0.9.54
+mss>=9.0
+img2pdf>=0.5
+Pillow>=10.0
+numpy>=1.24
+opencv-python>=4.8
+pymupdf>=1.27
+
+# ウィンドウ操作
+pygetwindow>=0.0.9
